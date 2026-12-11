@@ -37,7 +37,7 @@
     "@data-fair/lib-utils": "^1.14.2",
     "axios": "^1.21.1",
     "config": "^5.0.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
     "neostandard": "^0.14.1",
     "typescript": "^6.0.3"
